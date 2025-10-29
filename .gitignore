@@ -1,0 +1,70 @@
+# Virtual Environments
+mlp-speech-gender/
+venv/
+env/
+ENV/
+.venv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model Files (large)
+# *.keras
+*.h5
+*.pkl
+*.pth
+*.pt
+
+# # Training Outputs
+# training_summary_*.png
+# *.log
+
+# Datasets
+datasets/cv-corpus-*/
+*.mp3
+*.wav
+*.ogg
+
+# Large Data Files
+*.tsv
+*.csv
+*.hdf5
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+.env.local
